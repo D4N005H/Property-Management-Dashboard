@@ -1,0 +1,73 @@
+# --- Dependencies ---
+node_modules/
+/.pnp
+.pnp.js
+.pnp.*
+.yarn/*
+!.yarn/patches
+!.yarn/plugins
+!.yarn/releases
+!.yarn/versions
+
+# --- Build Outputs (Frontend & Backend) ---
+/dist
+/build
+/.next/
+/out/
+/coverage
+/.nyc_output
+
+# --- Environment Variables ---
+.env
+.env*.local
+.env.development.local
+.env.test.local
+.env.production.local
+
+# --- Logs ---
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+# --- IDE & OS Files ---
+.DS_Store
+Thumbs.db
+*.pem
+
+# IDE - General
+/.idea
+.project
+.classpath
+.c9/
+*.launch
+.settings/
+*.sublime-workspace
+
+# IDE - VSCode (Ignore local state, keep shared config)
+.vscode/*
+!.vscode/settings.json
+!.vscode/tasks.json
+!.vscode/launch.json
+!.vscode/extensions.json
+
+# --- Framework & Tooling Specifics ---
+# Next.js / Vercel
+.vercel
+*.tsbuildinfo
+next-env.d.ts
+
+# Prisma
+/generated/prisma
+
+# --- Temporary & Runtime Files ---
+.temp
+.tmp
+pids
+*.pid
+*.seed
+*.pid.lock
+report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
